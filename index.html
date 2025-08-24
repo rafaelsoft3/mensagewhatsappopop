@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="mensaje" placeholder="Escribe tu mensaje">
+<a id="enviarWhats" href="#" target="_blank">Enviar por WhatsApp</a>
+
+<script>
+  document.getElementById('enviarWhats').onclick = function() {
+    var mensaje = document.getElementById('mensaje').value;
+    var numero = "5493815131822"; // Número de teléfono del destinatario con código de país
+    var url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensaje);
+    window.open(url, '_blank');
+  }
+</script>
+
+    
+</body>
+</html>
